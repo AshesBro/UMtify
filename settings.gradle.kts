@@ -29,7 +29,7 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "UMtify"
+rootProject.name = "Ash Player"
 include(":app")
 include(":shared")
 include(":sharedUi")
