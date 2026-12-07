@@ -103,27 +103,7 @@ android {
      * the old list carried, so which translations survive is unchanged.
      */
     androidResources {
-        localeFilters += listOf(
-            "en",
-            "b+zh+Hant",
-            "de",
-            "es",
-            "fr",
-            "he",
-            "hi",
-            "id",
-            "it",
-            "ja",
-            "pl",
-            "pt",
-            "ru",
-            "th",
-            "tr",
-            "vi",
-            "zh",
-            "zh-rHK",
-            "zh-rTW",
-        )
+        localeFilters += listOf("en")
     }
 
     splits {
